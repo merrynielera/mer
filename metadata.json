@@ -1,0 +1,8 @@
+{
+  "name": "JoyRide Assist",
+  "description": "Reliable GPS tracking, ride booking, and accessible in-app chat for rides in Cagayan de Oro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
